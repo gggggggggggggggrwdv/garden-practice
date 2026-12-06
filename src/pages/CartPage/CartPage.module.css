@@ -1,0 +1,7 @@
+.page { min-height: 250px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: start; gap: 32px; }
+.items { display: grid; gap: 16px; }
+.empty { display: grid; gap: 32px; justify-items: start; }
+.empty p { font-size: 20px; line-height: 1.5; }
+@media (max-width: 1000px) { .layout { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 550px) { .empty { gap: 20px; } .empty p { font-size: 16px; } }

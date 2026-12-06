@@ -1,0 +1,6 @@
+.price { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.price strong { font-size: clamp(26px, 2.8vw, 40px); line-height: 1.1; font-weight: 600; }
+.price del { font-size: 20px; color: var(--gray); }
+.large strong { font-size: clamp(48px, 5.55vw, 80px); }
+.large del { font-size: 40px; }
+@media (max-width: 550px) { .price del { font-size: 16px; } .large del { font-size: 24px; } }

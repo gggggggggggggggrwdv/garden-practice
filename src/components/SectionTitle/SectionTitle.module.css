@@ -1,0 +1,6 @@
+.heading { display: flex; align-items: center; margin-bottom: 40px; gap: 32px; }
+.heading h1, .heading h2 { flex-shrink: 0; }
+.line { height: 1px; background: #ddd; flex: 1; }
+.heading a { color: #777; font-size: 16px; font-weight: 500; white-space: nowrap; border: 1px solid #ddd; padding: 8px 16px; border-radius: 6px; }
+.heading a:hover { color: var(--green); border-color: var(--green); }
+@media (max-width: 550px) { .heading { gap: 12px; margin-bottom: 24px; flex-wrap: wrap; } .heading a { font-size: 12px; padding: 6px 10px; } .heading h1, .heading h2 { flex-shrink: 1; } }

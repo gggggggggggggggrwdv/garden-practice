@@ -1,0 +1,6 @@
+.dialog { border: 0; border-radius: 12px; background: var(--green); color: white; padding: 32px; padding-right: 60px; width: min(94%, 548px); }
+.dialog::backdrop { background: rgba(0,0,0,.4); }
+.dialog h2 { font-size: 40px; margin-bottom: 24px; }
+.dialog p { font-size: 20px; line-height: 1.4; margin-top: 16px; }
+.dialog button { position: absolute; right: 12px; top: 12px; border: 0; color: white; background: transparent; font-size: 34px; min-width: 44px; height: 44px; line-height: 1; }
+@media (max-width: 550px) { .dialog { padding: 24px 44px 24px 24px; } .dialog h2 { font-size: 28px; } .dialog p { font-size: 16px; } }

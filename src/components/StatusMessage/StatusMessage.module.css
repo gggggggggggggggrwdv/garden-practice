@@ -1,0 +1,2 @@
+.message { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 30px 0; color: #666; }
+.message[role="alert"] { color: #a71919; }

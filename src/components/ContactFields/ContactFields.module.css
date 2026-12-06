@@ -1,0 +1,10 @@
+.fields { display: grid; gap: 16px; }
+.label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.fields input { width: 100%; color: #282828; border: 1px solid #ddd; background: white; border-radius: 6px; min-height: 58px; padding: 16px 24px; font-size: 20px; }
+.fields input::placeholder { color: #777; }
+.light input { background: transparent; border: 1px solid white; color: white; }
+.light input::placeholder { color: white; }
+.light input:focus-visible { outline: 2px solid white; }
+.error { margin-top: -12px; font-size: 14px; color: #a71919; }
+.light .error { color: #fff1c6; }
+@media (max-width: 550px) { .fields input { font-size: 16px; min-height: 48px; padding: 10px 14px; } .fields { gap: 12px; } }

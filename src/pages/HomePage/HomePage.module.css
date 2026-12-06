@@ -1,0 +1,6 @@
+.hero { background: linear-gradient(90deg,rgba(0,0,0,.33),rgba(0,0,0,.07)), url('../../assets/hero.png') center / cover no-repeat; min-height: 600px; color: white; padding: 80px 0 64px; }
+.hero h1 { font-size: clamp(52px, 6.7vw, 96px); line-height: 1.1; max-width: 1160px; margin-bottom: 40px; }
+.hero a { min-width: 218px; }
+.content { display: grid; gap: 80px; padding-top: 80px; }
+@media (max-width: 900px) { .hero { min-height: 440px; padding: 56px 0; } .hero h1 { margin-bottom: 28px; } .content { gap: 48px; padding-top: 48px; } }
+@media (max-width: 550px) { .hero { min-height: 370px; padding: 40px 0; } .hero h1 { font-size: 43px; } .hero a { min-width: 150px; } }
